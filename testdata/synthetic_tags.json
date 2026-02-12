@@ -1,0 +1,17 @@
+[
+  {
+    "tag_id": "FLOW_101_MAIN",
+    "source": "SIM",
+    "description": "Main flow rate"
+  },
+  {
+    "tag_id": "TEMP_101_DRYER",
+    "source": "SIM",
+    "description": "Dryer temperature"
+  },
+  {
+    "tag_id": "PRESS_202_FEED",
+    "source": "SIM",
+    "description": "Feed pressure"
+  }
+]
